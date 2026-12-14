@@ -49,9 +49,3 @@
 </p>
 
 </div>
-
----
-
-<p align="center">
-  <img src="https://visitcount.itsvg.in/api?id=Fayzeen&icon=0&color=0" alt="Profile views" />
-</p>
